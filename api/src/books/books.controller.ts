@@ -1,3 +1,4 @@
+
 import {
   Controller,
   Post,
@@ -7,14 +8,25 @@ import {
   Param,
   ParseIntPipe,
   Delete,
+  Query,
 } from '@nestjs/common';
+
 import { BooksService } from './books.service';
 import { CreateBookDto } from './dto/create-book.dto';
 import { UpdateBookDto } from './dto/update-book.dto';
+import { FindBooksQueryDto } from './dto/find-books-query.dto';
+import { UseGuards } from '@nestjs/common';
+import { Role } from '../generated/prisma/enums';
+import { JwtAuthGuard } from '../auth/jwt-auth.guard';
+import { RolesGuard } from '../auth/roles.guard';
+import { Roles } from '../auth/roles.decorator';
 
 @Controller('books')
 export class BooksController {
   constructor(private readonly booksService: BooksService) {}
+
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles(Role.LIBRARIAN)
 
   @Post()
   create(@Body() createBookDto: CreateBookDto) {
@@ -22,23 +34,31 @@ export class BooksController {
   }
 
   @Get()
-  findAll() {
-    return this.booksService.findAll();
+  findAll(@Query() query: FindBooksQueryDto) {
+    return this.booksService.findAll(query);
   }
 
   @Get(':id')
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.booksService.findOne(id);
-  } 
+  }
+
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles(Role.LIBRARIAN)
+
   @Patch(':id')
   update(
-  @Param('id', ParseIntPipe) id: number,
-  @Body() updateBookDto: UpdateBookDto,
+    @Param('id', ParseIntPipe) id: number,
+    @Body() updateBookDto: UpdateBookDto,
   ) {
-   return this.booksService.update(id, updateBookDto);
- }
- @Delete(':id')
-remove(@Param('id', ParseIntPipe) id: number) {
-  return this.booksService.remove(id);
- }
+    return this.booksService.update(id, updateBookDto);
+  }
+
+  @UseGuards(JwtAuthGuard, RolesGuard)
+  @Roles(Role.LIBRARIAN)
+
+  @Delete(':id')
+  remove(@Param('id', ParseIntPipe) id: number) {
+    return this.booksService.remove(id);
+  }
 }

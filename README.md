@@ -1,8 +1,8 @@
-\# Library Management System
+# Library Management System
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -14,25 +14,25 @@ The system uses NestJS, Prisma ORM and PostgreSQL. It provides a structured rela
 
 
 
-\## 2. Technology Stack
+## 2. Technology Stack
 
 
 
-\- \*\*Backend framework:\*\* NestJS
+- **Backend framework:** NestJS
 
-\- \*\*Programming language:\*\* TypeScript
+- **Programming language:** TypeScript
 
-\- \*\*ORM:\*\* Prisma 7
+- **ORM:** Prisma 7
 
-\- \*\*Database:\*\* PostgreSQL
+- **Database:** PostgreSQL
 
-\- \*\*Hosted database:\*\* Supabase PostgreSQL
+- **Hosted database:** Supabase PostgreSQL
 
-\- \*\*Database driver:\*\* PostgreSQL with Prisma driver adapter
+- **Database driver:** PostgreSQL with Prisma driver adapter
 
 
 
-\## 3. Project Structure
+## 3. Project Structure
 
 
 
@@ -40,59 +40,59 @@ The system uses NestJS, Prisma ORM and PostgreSQL. It provides a structured rela
 
 library-management-system/
 
-│
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
 
-├── .gitignore
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ .gitignore
 
-├── README.md
+ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ README.md
 
-│
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
 
-└── api/
+ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ api/
 
-&#x20;   ├── prisma/
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma/
 
-&#x20;   │   ├── migrations/
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ migrations/
 
-&#x20;   │   ├── schema.prisma
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ schema.prisma
 
-&#x20;   │   └── seed.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ seed.ts
 
-&#x20;   │
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
 
-&#x20;   ├── src/
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ src/
 
-&#x20;   │   ├── prisma/
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma/
 
-&#x20;   │   │   ├── prisma.module.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma.module.ts
 
-&#x20;   │   │   └── prisma.service.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma.service.ts
 
-&#x20;   │   ├── app.controller.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ app.controller.ts
 
-&#x20;   │   ├── app.module.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ app.module.ts
 
-&#x20;   │   ├── app.service.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ app.service.ts
 
-&#x20;   │   └── main.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ main.ts
 
-&#x20;   │
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
 
-&#x20;   ├── prisma.config.ts
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma.config.ts
 
-&#x20;   ├── package.json
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ package.json
 
-&#x20;   └── .env.example
+&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ .env.example
 
 ```
 
 
 
-\## 4. Database Models
+## 4. Database Models
 
 
 
-\### User
+### User
 
 
 
@@ -102,19 +102,19 @@ Stores registered system users.
 
 Important fields:
 
-\- `id`
+- `id`
 
-\- `name`
+- `name`
 
-\- `email`
+- `email`
 
-\- `password`
+- `password`
 
-\- `role`
+- `role`
 
-\- `createdAt`
+- `createdAt`
 
-\- `updatedAt`
+- `updatedAt`
 
 
 
@@ -122,13 +122,13 @@ The Role enum defines two user roles:
 
 
 
-\- `PATRON`
+- `PATRON`
 
-\- `LIBRARIAN`
+- `LIBRARIAN`
 
 
 
-\### Genre
+### Genre
 
 
 
@@ -138,15 +138,15 @@ Stores book categories.
 
 Important fields:
 
-\- `id`
+- `id`
 
-\- `name`
+- `name`
 
-\- `description`
+- `description`
 
-\- `createdAt`
+- `createdAt`
 
-\- `updatedAt`
+- `updatedAt`
 
 
 
@@ -154,7 +154,7 @@ A genre can be associated with multiple books.
 
 
 
-\### Book
+### Book
 
 
 
@@ -164,25 +164,25 @@ Stores the library's book catalogue.
 
 Important fields:
 
-\- `id`
+- `id`
 
-\- `title`
+- `title`
 
-\- `author`
+- `author`
 
-\- `isbn`
+- `isbn`
 
-\- `publicationYear`
+- `publicationYear`
 
-\- `totalCopies`
+- `totalCopies`
 
-\- `availableCopies`
+- `availableCopies`
 
-\- `genreId`
+- `genreId`
 
-\- `createdAt`
+- `createdAt`
 
-\- `updatedAt`
+- `updatedAt`
 
 
 
@@ -190,7 +190,7 @@ Each book belongs to one genre.
 
 
 
-\### SetBook
+### SetBook
 
 
 
@@ -200,21 +200,21 @@ Stores additional information about prescribed secondary-school literature.
 
 It links to a Book and records:
 
-\- Subject
+- Subject
 
-\- Category
+- Category
 
-\- Curriculum
+- Curriculum
 
-\- Class level
+- Class level
 
-\- Publisher
+- Publisher
 
-\- Compulsory status, where known
+- Compulsory status, where known
 
-\- Prescription start and end years
+- Prescription start and end years
 
-\- Notes
+- Notes
 
 
 
@@ -222,11 +222,11 @@ The system includes enums for set-book subjects, categories and curriculum types
 
 
 
-\## 5. Schema Decisions
+## 5. Schema Decisions
 
 
 
-\### Why Book references Genre
+### Why Book references Genre
 
 
 
@@ -238,13 +238,13 @@ This relational design provides several benefits:
 
 
 
-1\. \*\*Reduces duplication:\*\* Genre names and descriptions are stored once.
+1. **Reduces duplication:** Genre names and descriptions are stored once.
 
-2\. \*\*Maintains consistency:\*\* A book can only reference an existing genre through its foreign key.
+2\. **Maintains consistency:** A book can only reference an existing genre through its foreign key.
 
-3\. \*\*Simplifies updates:\*\* Changing a genre description does not require updating every book.
+3\. **Simplifies updates:** Changing a genre description does not require updating every book.
 
-4\. \*\*Supports queries:\*\* Prisma relations make it possible to retrieve books together with their associated genres.
+4\. **Supports queries:** Prisma relations make it possible to retrieve books together with their associated genres.
 
 
 
@@ -252,7 +252,7 @@ This design follows relational database principles and makes the catalogue easie
 
 
 
-\### Why SetBook is a separate model
+### Why SetBook is a separate model
 
 
 
@@ -264,11 +264,11 @@ Keeping these details in a separate model avoids adding curriculum-specific fiel
 
 
 
-\## 6. Database Setup
+## 6. Database Setup
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
@@ -276,17 +276,17 @@ Install:
 
 
 
-\- Node.js
+- Node.js
 
-\- npm
+- npm
 
-\- PostgreSQL database or a hosted PostgreSQL service
+- PostgreSQL database or a hosted PostgreSQL service
 
-\- Git
+- Git
 
 
 
-\### Install dependencies
+### Install dependencies
 
 
 
@@ -304,7 +304,7 @@ npm install
 
 
 
-\### Configure environment variables
+### Configure environment variables
 
 
 
@@ -312,7 +312,7 @@ Create a `.env` file using `.env.example` as a template.
 
 
 
-Set `DATABASE\_URL` to your PostgreSQL connection string.
+Set `DATABASE_URL` to your PostgreSQL connection string.
 
 
 
@@ -320,7 +320,7 @@ Do not commit `.env` or expose database credentials.
 
 
 
-\### Generate Prisma Client
+### Generate Prisma Client
 
 
 
@@ -332,7 +332,7 @@ npx prisma generate
 
 
 
-\### Apply database migrations
+### Apply database migrations
 
 
 
@@ -348,7 +348,7 @@ npx prisma migrate deploy
 
 
 
-\### Seed the database
+### Seed the database
 
 
 
@@ -364,7 +364,7 @@ The seed script creates or updates the sample genres, general books and set-book
 
 
 
-\## 7. Running the API
+## 7. Running the API
 
 
 
@@ -384,7 +384,7 @@ The NestJS application runs in development mode.
 
 
 
-\## 8. Validation and Build
+## 8. Validation and Build
 
 
 
@@ -424,7 +424,7 @@ npm run build
 
 
 
-\## 9. Database Migrations
+## 9. Database Migrations
 
 
 
@@ -444,7 +444,7 @@ Each migration records a database structure change and allows the schema history
 
 
 
-\## 10. Assignment Deliverables
+## 10. Assignment Deliverables
 
 
 
@@ -452,61 +452,38 @@ The project combines the shared requirements of Assignment 1 and Assignment 2:
 
 
 
-\- Prisma models for Book, Genre and User.
+- Prisma models for Book, Genre and User.
 
-\- Role enum with PATRON and LIBRARIAN.
+- Role enum with PATRON and LIBRARIAN.
 
-\- Relational Book-to-Genre association.
+- Relational Book-to-Genre association.
 
-\- Hosted PostgreSQL database.
+- Hosted PostgreSQL database.
 
-\- Database migrations.
+- Database migrations.
 
-\- Seed data containing at least 15 books across at least four genres.
+- Seed data containing at least 15 books across at least four genres.
 
-\- Prisma service integrated into NestJS.
+- Prisma service integrated into NestJS.
 
-\- Documented database schema decisions.
+- Documented database schema decisions.
 
-\- Additional SetBook model for curriculum-specific literature information.
-
-
-
-\## 11. Security Notes
+- Additional SetBook model for curriculum-specific literature information.
 
 
 
-\- Database credentials are stored in environment variables.
-
-\- `.env` files are excluded from Git.
-
-\- Generated dependencies and build artefacts are excluded from Git.
-
-\- Passwords must be securely hashed before being stored in the database.
+## 11. Security Notes
 
 
 
-\## 12. Future Development
+- Database credentials are stored in environment variables.
 
+- `.env` files are excluded from Git.
 
+- Generated dependencies and build artefacts are excluded from Git.
 
-Potential next development stages include:
+- Passwords must be securely hashed before being stored in the database.
 
-
-
-\- Book catalogue API endpoints.
-
-\- User registration and authentication.
-
-\- Role-based access control.
-
-\- Book borrowing and returns.
-
-\- Book reviews and ratings.
-
-\- Search and filtering.
-
-\- Library inventory management.
  
 ## Prisma vs Document Databases
 
@@ -528,3 +505,70 @@ information when the same data is used in multiple places.
 Using Prisma helped me understand the importance of
 relational modelling, foreign keys, migrations and
 maintaining data integrity.
+
+## 12. Completed API Implementation
+### Authentication
+Method	Endpoint	Description
+POST	/auth/register	Register a new user
+POST	/auth/login	Log in and receive a JWT
+
+Passwords are hashed using bcrypt before storage. Newly registered users receive the PATRON role by default.
+### Genre Endpoints
+Method	Endpoint	Description
+POST	/genres	Create a genre
+GET	/genres	Retrieve all genres
+GET	/genres/:id	Retrieve one genre
+PATCH	/genres/:id	Update a genre
+DELETE	/genres/:id	Delete a genre
+
+### Book Endpoints
+Method	Endpoint	Description
+POST	/books	Create a book
+GET	/books	Retrieve books
+GET	/books/:id	Retrieve one book
+PATCH	/books/:id	Update a book
+DELETE	/books/:id	Delete a book
+
+The book listing endpoint supports:
+- genreId â€“ Filter books by genre.
+- search â€“ Search book titles and authors.
+- page â€“ Select the page number.
+- limit â€“ Control the number of results per page.
+Example:
+GET /books?page=1&limit=10&search=river
+
+
+### Authorization
+Creating, updating and deleting books requires a valid JWT access token and the LIBRARIAN role.
+
+Include the token in the request header:
+Authorization: Bearer YOUR_ACCESS_TOKEN
+
+
+PATRON users cannot perform protected book write operations.
+### Validation and Security
+The application uses a global NestJS ValidationPipe with:
+- whitelist: true
+- forbidNonWhitelisted: true
+- transform: true
+DTOs validate incoming book, genre and authentication data.
+
+CORS is enabled in the NestJS application.
+### Postman Testing
+The Postman collection is available at:
+
+api/docs/postman_collection.json
+
+Import this file into Postman to test authentication, genre and book endpoints.
+
+Set the baseUrl collection variable to http://localhost:3000.
+
+Log in to obtain an access token. Use a LIBRARIAN account to test protected book operations.
+
+## 13. Future Development
+Potential next development stages include:
+- Book borrowing and returns.
+- Book reviews and ratings.
+- User profile management.
+- Library inventory management.
+- Additional reporting features.
