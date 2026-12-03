@@ -78,6 +78,8 @@ library-management-system/
 |   |   +-- app.module.ts
 |   |   +-- app.service.ts
 |   |   +-- main.ts
+|   |
+|   +-- docs/
 |   |   +-- postman_collection.json
 |   |
 |   +-- .env.example
