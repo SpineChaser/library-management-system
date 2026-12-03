@@ -561,6 +561,38 @@ async function main() {
       });
     }
   }
+    // 5. Create or update library spaces.
+  const spaces = [
+    {
+      name: 'Reading Room',
+      description: 'A shared space for individual reading and study.',
+    },
+    {
+      name: 'Group Study Room',
+      description: 'A space for group discussions and collaborative study.',
+    },
+    {
+      name: 'Computer Lab',
+      description: 'A space with computers for research and learning.',
+    },
+    {
+      name: 'Quiet Study Area',
+      description: 'A quiet space for focused individual study.',
+    },
+  ];
+
+  for (const space of spaces) {
+    await prisma.space.upsert({
+      where: { name: space.name },
+      update: {
+        description: space.description,
+        isActive: true,
+      },
+      create: space,
+    });
+  }
+
+  console.log(`${spaces.length} library spaces created or updated.`);
 
   console.log(`${setBooks.length} set-book records created or updated.`);
   console.log('16 books created or updated.');
