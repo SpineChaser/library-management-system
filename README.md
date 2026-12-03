@@ -34,59 +34,93 @@ The system uses NestJS, Prisma ORM and PostgreSQL. It provides a structured rela
 
 ## 3. Project Structure
 
-
+The project is organized into a NestJS backend API and a React frontend.
 
 ```text
-
 library-management-system/
-
-ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
-
-ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ .gitignore
-
-ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ README.md
-
-ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
-
-ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ api/
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma/
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ migrations/
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ schema.prisma
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ seed.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ src/
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma/
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma.module.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma.service.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ app.controller.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ app.module.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ app.service.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ main.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬Å¡
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ prisma.config.ts
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ…â€œÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ package.json
-
-&#x20;   ÃƒÂ¢Ã¢â‚¬ÂÃ¢â‚¬ÂÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ÃƒÂ¢Ã¢â‚¬ÂÃ¢â€šÂ¬ .env.example
-
-```
-
-
+|
++-- api/
+|   +-- prisma/
+|   |   +-- migrations/
+|   |   +-- schema.prisma
+|   |   +-- seed.ts
+|   |
+|   +-- src/
+|   |   +-- auth/
+|   |   |   +-- dto/
+|   |   |   +-- auth.controller.ts
+|   |   |   +-- auth.module.ts
+|   |   |   +-- auth.service.ts
+|   |   |   +-- jwt-auth.guard.ts
+|   |   |   +-- jwt.strategy.ts
+|   |   |   +-- roles.decorator.ts
+|   |   |   +-- roles.guard.ts
+|   |   |
+|   |   +-- books/
+|   |   |   +-- dto/
+|   |   |   +-- books.controller.ts
+|   |   |   +-- books.module.ts
+|   |   |   +-- books.service.ts
+|   |   |
+|   |   +-- genres/
+|   |   |   +-- dto/
+|   |   |   +-- genres.controller.ts
+|   |   |   +-- genres.module.ts
+|   |   |   +-- genres.service.ts
+|   |   |
+|   |   +-- prisma/
+|   |   |   +-- prisma.module.ts
+|   |   |   +-- prisma.service.ts
+|   |   |
+|   |   +-- generated/
+|   |   +-- app.controller.ts
+|   |   +-- app.controller.spec.ts
+|   |   +-- app.module.ts
+|   |   +-- app.service.ts
+|   |   +-- main.ts
+|   |   +-- postman_collection.json
+|   |
+|   +-- .env.example
+|   +-- package.json
+|   +-- prisma.config.ts
+|   +-- README.md
+|   +-- AGENTS.md
+|
++-- client/
+|   +-- public/
+|   |
+|   +-- src/
+|   |   +-- assets/
+|   |   +-- components/
+|   |   |   +-- BookCard.jsx
+|   |   |   +-- BookGrid.jsx
+|   |   |   +-- GenreFilter.jsx
+|   |   |   +-- Navbar.jsx
+|   |   |   +-- ProtectedRoute.jsx
+|   |   |   +-- SearchBar.jsx
+|   |   |
+|   |   +-- context/
+|   |   |   +-- ReadingListContext.jsx
+|   |   |
+|   |   +-- pages/
+|   |   |   +-- BookDetail.jsx
+|   |   |   +-- HomePage.jsx
+|   |   |   +-- LoginPage.jsx
+|   |   |   +-- ReadingListPage.jsx
+|   |   |   +-- RegisterPage.jsx
+|   |   |   +-- SpaceBookingPage.jsx
+|   |   |
+|   |   +-- App.jsx
+|   |   +-- App.css
+|   |   +-- index.css
+|   |   +-- main.jsx
+|   |
+|   +-- package.json
+|   +-- vite.config.js
+|
++-- .gitignore
++-- README.md
++-- architecture.md
 
 ## 4. Database Models
 
