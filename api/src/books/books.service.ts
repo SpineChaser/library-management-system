@@ -75,20 +75,19 @@ export class BooksService {
       }),
     };
 
-    const [books, total] = await this.prisma.$transaction([
-      this.prisma.book.findMany({
-        where,
-        include: {
-          genre: true,
-        },
-        orderBy: {
-          createdAt: 'desc',
-        },
-        skip: (page - 1) * limit,
-        take: limit,
-      }),
-      this.prisma.book.count({ where }),
-    ]);
+    const books = await this.prisma.book.findMany({
+      where,
+      include: {
+        genre: true,
+      },
+      orderBy: {
+        createdAt: 'desc',
+      },
+      skip: (page - 1) * limit,
+      take: limit,
+    });
+
+    const total = await this.prisma.book.count({ where });
 
     return {
       data: books,
